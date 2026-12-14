@@ -1,156 +1,32 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>J.A.R.V.I.S AI Assistant</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            padding: 20px;
-            background: #050505;
-            color: #00ffff;
-            font-family: Arial, sans-serif;
-        }
-
-        h1 {
-            text-align: center;
-            letter-spacing: 3px;
-            text-shadow: 0 0 15px #00ffff;
-        }
-
-        .status {
-            text-align: center;
-            color: #00ff88;
-            margin-bottom: 20px;
-        }
-
-        #chat {
-            height: 55vh;
-            overflow-y: auto;
-            border: 1px solid #00ffff;
-            border-radius: 12px;
-            padding: 12px;
-            background: #080d12;
-        }
-
-        .msg {
-            padding: 12px;
-            margin: 10px 0;
-            border-radius: 8px;
-            line-height: 1.5;
-            overflow-wrap: anywhere;
-            white-space: pre-wrap;
-        }
-
-        .user {
-            background: #102b35;
-            color: #fff;
-        }
-
-        .ai {
-            background: #102018;
-            color: #00ff99;
-        }
-
-        .controls {
-            display: flex;
-            gap: 8px;
-            margin-top: 15px;
-        }
-
-        input[type="text"] {
-            flex: 1;
-            min-width: 0;
-            padding: 14px;
-            background: #111;
-            border: 1px solid #00ffff;
-            color: white;
-            border-radius: 8px;
-        }
-
-        button {
-            padding: 12px;
-            background: #003b46;
-            border: 1px solid #00ffff;
-            color: #00ffff;
-            border-radius: 8px;
-            cursor: pointer;
-        }
-
-        button:active {
-            background: #006677;
-        }
-
-        .extra {
-            display: flex;
-            justify-content: center;
-            gap: 12px;
-            margin-top: 15px;
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 20px;
-            color: #777;
-        }
-    </style>
-
-    <script src="script.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J.A.R.V.I.S</title>
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <h1>J.A.R.V.I.S</h1>
-
-    <div class="status">
-        ● AI ASSISTANT SYSTEM
-    </div>
-
-    <div id="chat">
-        <div class="msg ai">
-            J.A.R.V.I.S: Hello! How can I help you?
-        </div>
-    </div>
-
-    <div class="controls">
-
-        <input
-            type="text"
-            id="msg"
-            placeholder="Ask JARVIS anything..."
-        >
-
-        <button id="send">SEND</button>
-
-    </div>
-
-    <div class="extra">
-
-        <button id="mic-btn">MIC</button>
-
-        <button id="cam-btn">IMAGE</button>
-
-        <button id="clear-btn">CLEAR</button>
-
-        <input
-            type="file"
-            id="img-input"
-            accept="image/*"
-            hidden
-        >
-
-    </div>
-
-    <div class="footer">
-        J.A.R.V.I.S AI Assistant | Powered by Gemini
-    </div>
-
+ <header><h1>J.A.R.V.I.S</h1><p>MOBILE EDITION</p></header>
+ <div class="core">
+ <div class="ring r1"></div>
+ <div class="ring r2"></div>
+ <div class="center"></div>
+ </div>
+ <p class="core-text">CORE ACTIVE</p>
+ <div class="status">
+ <h2>SYSTEM STATUS</h2>
+ <div class="row"><span>AI CORE</span><b class="on">● ONLINE</b></div>
+ <div class="row"><span>NETWORK</span><b class="on">● ONLINE</b></div>
+ <div class="row"><span>VOICE</span><b class="off">○ LOCKED</b></div>
+ <div class="row"><span>MEMORY</span><b class="off">○ LOCKED</b></div>
+ </div>
+ <div class="chat" id="chat"></div>
+ <div class="input-area">
+ <input id="msg" placeholder="Ask J.A.R.V.I.S...">
+ <button id="send">SEND</button><button id="mic-btn">🎙️</button>
+ </div>
+ <script src="script.js"></script>
 </body>
 </html>
